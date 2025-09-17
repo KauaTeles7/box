@@ -1,0 +1,47 @@
+.box{
+    width: 400px; /* Largura */
+    height: 400px;  /* Altura*/
+    background-color: lightblue; /* Definir a cor da caixa */
+    border: 3px solid black; /* Borda preta */
+    margin: 0px; /* Adicionar espaço extrema*/
+    margin-left: 50px;
+
+}
+
+
+.pai {
+    position: relative;
+    margin: 0px;
+    width: 400px; /* Largura */
+    height: 400px;  /* Altura*/
+    background-color: lightblue; /* Definir a cor da caixa */
+    border: 5px solid black; /* Borda preta */
+    margin: 0px; /* Adicionar espaço extrema*/
+    margin-left: 50px;
+    top: 500px;
+    left: 500px;
+}
+
+.filho1 {
+    position: absolute;
+    width: 100px; 
+    height: 100px;  
+    background-color: yellow; 
+    border: 5px solid red; 
+    margin: 0px; 
+    top: 50px;
+    right: 200px; 
+}
+
+.filho2{
+    display: flex;
+    position: absolute;
+    left: 250px;
+    top: 150px;
+    width: 100px;
+    height: 100px;  
+    background-color: green; 
+    border: 3px solid red; 
+    margin: 0px;
+    border-radius: 20px;
+}
